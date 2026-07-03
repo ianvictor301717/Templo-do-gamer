@@ -1,0 +1,208 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #3b6cca;
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+    position: relative;
+    min-height: 100vh;
+}
+
+.navbar {
+    background-color: #16203b; 
+    width: 100%;
+    padding: 20px 0 8px 0;
+    position: relative;
+    border-bottom: 3px solid #10172b; 
+}
+
+.nav-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+}
+
+.nav-group {
+    display: flex;
+    gap: 35px; 
+    flex: 1;
+}
+
+.nav-group.justify-right {
+    justify-content: flex-end;
+}
+
+.nav-group a {
+    color: #ffffff;
+    text-decoration: none;
+    font-family: 'Inter', sans-serif;
+    font-weight: 900;
+    font-size: 1.35rem;
+    letter-spacing: -0.3px;
+    transition: opacity 0.2s ease;
+}
+
+.nav-group a:hover {
+    opacity: 0.8;
+}
+
+.logo-block {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    top: 12px; 
+    z-index: 5;
+    padding: 0 20px;
+}
+
+.logo-img {
+    height: 115px;
+    width: 115px;
+    object-fit: contain;
+}
+
+
+
+
+.main-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px 20px 60px 20px;
+    position: relative;
+    z-index: 5;
+    text-align: center;
+}
+
+
+.welcome-section h1 {
+    font-size: 3rem;
+    font-weight: 900;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+          font-family: "Vast Shadow", serif;
+
+}
+
+.welcome-text {
+    font-size: 1.5rem;
+    line-height: 1.5;
+    max-width: 1000px;
+    margin: 0 auto 30px auto;
+    font-weight: 400;
+          font-family: "Vast Shadow", serif;
+
+}
+
+.promo-date {
+    font-size: 1.6rem;
+    font-weight: 900;
+    margin-bottom: 40px;
+          font-family: "Vast Shadow", serif;
+
+}
+
+
+.banner-container {
+    max-width: 850px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.banner-frame {
+    background-color: #1c2c54; 
+    border-radius: 40px;
+    padding: 30px;
+    width: 100%;
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.4);
+    margin-bottom: 25px;
+}
+
+.banner-img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    display: block;
+}
+
+/* Botão Ver Oferta */
+.action-container {
+    display: flex;
+    justify-content: center;
+}
+
+.btn-ver-oferta {
+    display: inline-block;
+    background-color: transparent;
+    color: #ffffff;
+    text-decoration: none;
+    border: none;
+    font-family: 'Inter', sans-serif;
+    font-weight: 900;
+    font-size: 2rem;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.btn-ver-oferta:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+
+.bg-icon {
+    position: absolute;
+    background-repeat: no-repeat;
+    background-size: contain;
+    opacity: 0.15; 
+    pointer-events: none;
+    z-index: 1;
+}
+
+.controle-meio-esquerdo {
+    top: 420px;
+    left: 4%;
+    width: 180px;
+    height: 180px;
+    transform: rotate(-15deg);
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%231c2c54'><path d='M21 6H3c-1.1 0-2 .9-2 2v8c0 1.1.9 2 2 2h18c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-10 7H8v3H6v-3H3v-2h3V8h2v3h3v2zm4.5 2c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm3-3c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z'/></svg>");
+}
+
+.fone-meio-direito {
+    top: 240px;
+    right: 4%;
+    width: 200px;
+    height: 200px;
+    transform: rotate(15deg);
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%231c2c54'><path d='M12 2C6.48 2 2 6.48 2 12v7c0 1.1.9 2 2 2h3v-8H4v-1c0-4.41 3.59-8 8-8s8 4.41 8 8v1h-3v8h3c1.1 0 2-.9 2-2v-7c0-5.52-4.48-10-10-10z'/></svg>");
+}
+
+.fone-baixo-esquerdo {
+    bottom: 50px;
+    left: 5%;
+    width: 180px;
+    height: 180px;
+    transform: rotate(-30deg);
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%231c2c54'><path d='M12 2C6.48 2 2 6.48 2 12v7c0 1.1.9 2 2 2h3v-8H4v-1c0-4.41 3.59-8 8-8s8 4.41 8 8v1h-3v8h3c1.1 0 2-.9 2-2v-7c0-5.52-4.48-10-10-10z'/></svg>");
+}
+
+.chip-baixo-direito {
+    bottom: 80px;
+    right: 5%;
+    width: 210px;
+    height: 210px;
+    transform: rotate(5deg);
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%231c2c54'><path d='M21 2H3c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h7v2H8v2h8v-2h-2v-2h7c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H3V4h18v12z'/></svg>");
+}
